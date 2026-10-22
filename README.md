@@ -1,5 +1,9 @@
 # GoExplore – Händler- und Marktanalyse
 
+> 👥 **Teamprojekt** ([Georgij Vinnichenko](https://github.com/georgijvinnichenko97), [Tim Maximilian Ernst](https://github.com/Tim-M-Ernst) und Giovanni Petraroli) aus der Weiterbildung *Data Analytics & AI* an der WBS Coding School.
+> **Mein Beitrag:** Analyse & Präsentation im Team.
+> Original-Repository: [georgijvinnichenko97/goexplore-analysis](https://github.com/georgijvinnichenko97/goexplore-analysis)
+
 ![SQL](https://img.shields.io/badge/SQL-BigQuery-4285F4?logo=googlebigquery&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-Pivot%20%26%20Dashboard-217346?logo=microsoftexcel&logoColor=white)
 ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-Dashboard-4285F4?logo=looker&logoColor=white)
