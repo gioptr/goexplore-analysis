@@ -1,0 +1,12 @@
+# Betriebssystem
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Excel-Sperrdateien (entstehen, wenn eine Datei geöffnet ist)
+~$*
+
+# Zugangsdaten niemals hochladen
+.env
+*credentials*.json
+service-account*.json
